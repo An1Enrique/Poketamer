@@ -1,6 +1,6 @@
 [package]
 name = "pokewidget"
-version = "1.1.1"
+version = "1.1.2"
 description = "2D retro pixel-art Pokémon desktop companion"
 authors = ["PokeWidget"]
 edition = "2021"
