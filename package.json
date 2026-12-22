@@ -1,0 +1,15 @@
+{
+  "name": "pokewidget",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Dragonite 2D retro pixel-art desktop companion built with Tauri v2",
+  "scripts": {
+    "tauri": "tauri",
+    "dev": "tauri dev",
+    "build": "tauri build",
+    "fetch-sprites": "node scripts/fetch-sprites.mjs"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.5.0"
+  }
+}

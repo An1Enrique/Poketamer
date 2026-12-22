@@ -1,0 +1,1689 @@
+{
+  "source": "PMDCollab SpriteCollab",
+  "directions": [
+    "down",
+    "downRight",
+    "right",
+    "upRight",
+    "up",
+    "upLeft",
+    "left",
+    "downLeft"
+  ],
+  "pokemon": {
+    "0147": {
+      "id": "0147",
+      "name": "Dratini",
+      "line": "dragonite",
+      "canFly": false,
+      "evolvesTo": "0148",
+      "evolveXp": 60,
+      "phrases": [
+        "¡Dratiii!",
+        "♪",
+        "✨",
+        "¡Hola!"
+      ],
+      "portrait": "sprites/0147/portrait.png",
+      "roles": {
+        "idle": "Idle",
+        "walk": "Walk",
+        "fly": "Walk",
+        "dash": "Charge",
+        "sleep": "Sleep",
+        "hop": "Hop",
+        "spin": "Rotate",
+        "grab": "Hurt",
+        "eat": "Hop"
+      },
+      "animations": {
+        "Walk": {
+          "file": "sprites/0147/Walk-Anim.png",
+          "frameWidth": 32,
+          "frameHeight": 40,
+          "cols": 5,
+          "rows": 8,
+          "durations": [
+            10,
+            8,
+            8,
+            8,
+            8
+          ]
+        },
+        "Idle": {
+          "file": "sprites/0147/Idle-Anim.png",
+          "frameWidth": 32,
+          "frameHeight": 40,
+          "cols": 4,
+          "rows": 8,
+          "durations": [
+            10,
+            20,
+            10,
+            20
+          ]
+        },
+        "Sleep": {
+          "file": "sprites/0147/Sleep-Anim.png",
+          "frameWidth": 24,
+          "frameHeight": 24,
+          "cols": 2,
+          "rows": 1,
+          "durations": [
+            30,
+            35
+          ]
+        },
+        "EventSleep": {
+          "file": "sprites/0147/EventSleep-Anim.png",
+          "frameWidth": 24,
+          "frameHeight": 32,
+          "cols": 2,
+          "rows": 8,
+          "durations": [
+            30,
+            35
+          ]
+        },
+        "Hop": {
+          "file": "sprites/0147/Hop-Anim.png",
+          "frameWidth": 32,
+          "frameHeight": 88,
+          "cols": 10,
+          "rows": 8,
+          "durations": [
+            2,
+            1,
+            2,
+            3,
+            4,
+            4,
+            3,
+            2,
+            1,
+            2
+          ]
+        },
+        "Charge": {
+          "file": "sprites/0147/Charge-Anim.png",
+          "frameWidth": 32,
+          "frameHeight": 40,
+          "cols": 10,
+          "rows": 8,
+          "durations": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        "Hurt": {
+          "file": "sprites/0147/Hurt-Anim.png",
+          "frameWidth": 48,
+          "frameHeight": 64,
+          "cols": 2,
+          "rows": 8,
+          "durations": [
+            2,
+            8
+          ]
+        },
+        "Rotate": {
+          "file": "sprites/0147/Rotate-Anim.png",
+          "frameWidth": 32,
+          "frameHeight": 32,
+          "cols": 9,
+          "rows": 8,
+          "durations": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        "Attack": {
+          "file": "sprites/0147/Attack-Anim.png",
+          "frameWidth": 64,
+          "frameHeight": 80,
+          "cols": 10,
+          "rows": 8,
+          "durations": [
+            2,
+            4,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            2,
+            2
+          ]
+        }
+      }
+    },
+    "0148": {
+      "id": "0148",
+      "name": "Dragonair",
+      "line": "dragonite",
+      "canFly": true,
+      "evolvesTo": "0149",
+      "evolveXp": 100,
+      "phrases": [
+        "¡Draaair!",
+        "✨",
+        "♪",
+        "¡Qué brisa!"
+      ],
+      "portrait": "sprites/0148/portrait.png",
+      "roles": {
+        "idle": "Walk",
+        "walk": "Walk",
+        "fly": "Walk",
+        "dash": "Charge",
+        "sleep": "Sleep",
+        "hop": "Hop",
+        "spin": "Rotate",
+        "grab": "Hurt",
+        "eat": "Hop"
+      },
+      "animations": {
+        "Walk": {
+          "file": "sprites/0148/Walk-Anim.png",
+          "frameWidth": 48,
+          "frameHeight": 56,
+          "cols": 7,
+          "rows": 8,
+          "durations": [
+            8,
+            6,
+            6,
+            8,
+            6,
+            6,
+            6
+          ]
+        },
+        "Sleep": {
+          "file": "sprites/0148/Sleep-Anim.png",
+          "frameWidth": 24,
+          "frameHeight": 48,
+          "cols": 2,
+          "rows": 1,
+          "durations": [
+            30,
+            35
+          ]
+        },
+        "Hop": {
+          "file": "sprites/0148/Hop-Anim.png",
+          "frameWidth": 48,
+          "frameHeight": 104,
+          "cols": 10,
+          "rows": 8,
+          "durations": [
+            2,
+            1,
+            2,
+            3,
+            4,
+            4,
+            3,
+            2,
+            1,
+            2
+          ]
+        },
+        "Charge": {
+          "file": "sprites/0148/Charge-Anim.png",
+          "frameWidth": 40,
+          "frameHeight": 56,
+          "cols": 10,
+          "rows": 8,
+          "durations": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        "Hurt": {
+          "file": "sprites/0148/Hurt-Anim.png",
+          "frameWidth": 48,
+          "frameHeight": 72,
+          "cols": 2,
+          "rows": 8,
+          "durations": [
+            2,
+            8
+          ]
+        },
+        "Rotate": {
+          "file": "sprites/0148/Rotate-Anim.png",
+          "frameWidth": 40,
+          "frameHeight": 48,
+          "cols": 9,
+          "rows": 8,
+          "durations": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        "Attack": {
+          "file": "sprites/0148/Attack-Anim.png",
+          "frameWidth": 80,
+          "frameHeight": 80,
+          "cols": 10,
+          "rows": 8,
+          "durations": [
+            2,
+            6,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            2,
+            2
+          ]
+        }
+      }
+    },
+    "0149": {
+      "id": "0149",
+      "name": "Dragonite",
+      "line": "dragonite",
+      "canFly": true,
+      "evolvesTo": null,
+      "evolveXp": 0,
+      "phrases": [
+        "¡Draaa!",
+        "¡Draaagon!",
+        "♪",
+        "✨"
+      ],
+      "portrait": "sprites/0149/portrait.png",
+      "roles": {
+        "idle": "Idle",
+        "walk": "Walk",
+        "fly": "Special0",
+        "dash": "Charge",
+        "sleep": "Sleep",
+        "hop": "Hop",
+        "spin": "Rotate",
+        "grab": "Hurt",
+        "eat": "Hop"
+      },
+      "animations": {
+        "Walk": {
+          "file": "sprites/0149/Walk-Anim.png",
+          "frameWidth": 40,
+          "frameHeight": 56,
+          "cols": 4,
+          "rows": 8,
+          "durations": [
+            8,
+            12,
+            8,
+            12
+          ]
+        },
+        "Idle": {
+          "file": "sprites/0149/Idle-Anim.png",
+          "frameWidth": 40,
+          "frameHeight": 64,
+          "cols": 7,
+          "rows": 8,
+          "durations": [
+            40,
+            2,
+            2,
+            3,
+            3,
+            2,
+            2
+          ]
+        },
+        "Sleep": {
+          "file": "sprites/0149/Sleep-Anim.png",
+          "frameWidth": 32,
+          "frameHeight": 40,
+          "cols": 2,
+          "rows": 1,
+          "durations": [
+            30,
+            35
+          ]
+        },
+        "Hop": {
+          "file": "sprites/0149/Hop-Anim.png",
+          "frameWidth": 40,
+          "frameHeight": 104,
+          "cols": 10,
+          "rows": 8,
+          "durations": [
+            2,
+            1,
+            2,
+            3,
+            4,
+            4,
+            3,
+            2,
+            1,
+            2
+          ]
+        },
+        "Charge": {
+          "file": "sprites/0149/Charge-Anim.png",
+          "frameWidth": 40,
+          "frameHeight": 48,
+          "cols": 10,
+          "rows": 8,
+          "durations": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        "Special0": {
+          "file": "sprites/0149/Special0-Anim.png",
+          "frameWidth": 48,
+          "frameHeight": 56,
+          "cols": 6,
+          "rows": 8,
+          "durations": [
+            10,
+            4,
+            8,
+            10,
+            4,
+            8
+          ]
+        },
+        "Hurt": {
+          "file": "sprites/0149/Hurt-Anim.png",
+          "frameWidth": 48,
+          "frameHeight": 72,
+          "cols": 2,
+          "rows": 8,
+          "durations": [
+            2,
+            8
+          ]
+        },
+        "Rotate": {
+          "file": "sprites/0149/Rotate-Anim.png",
+          "frameWidth": 40,
+          "frameHeight": 56,
+          "cols": 9,
+          "rows": 8,
+          "durations": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        "Attack": {
+          "file": "sprites/0149/Attack-Anim.png",
+          "frameWidth": 72,
+          "frameHeight": 80,
+          "cols": 13,
+          "rows": 8,
+          "durations": [
+            2,
+            4,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ]
+        }
+      }
+    },
+    "0243": {
+      "id": "0243",
+      "name": "Raikou",
+      "line": "raikou",
+      "canFly": false,
+      "evolvesTo": null,
+      "evolveXp": 0,
+      "phrases": [
+        "¡GRAAW! ⚡",
+        "⚡✨",
+        "¡Trueno!",
+        "¡Raikou!"
+      ],
+      "portrait": "sprites/0243/portrait.png",
+      "roles": {
+        "idle": "Idle",
+        "walk": "Walk",
+        "fly": "Walk",
+        "dash": "Charge",
+        "sleep": "Sleep",
+        "hop": "Hop",
+        "spin": "Rotate",
+        "grab": "Hurt",
+        "eat": "Hop"
+      },
+      "animations": {
+        "Walk": {
+          "file": "sprites/0243/Walk-Anim.png",
+          "frameWidth": 40,
+          "frameHeight": 48,
+          "cols": 4,
+          "rows": 8,
+          "durations": [
+            8,
+            10,
+            8,
+            10
+          ]
+        },
+        "Idle": {
+          "file": "sprites/0243/Idle-Anim.png",
+          "frameWidth": 56,
+          "frameHeight": 48,
+          "cols": 14,
+          "rows": 8,
+          "durations": [
+            60,
+            10,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            10
+          ]
+        },
+        "Sleep": {
+          "file": "sprites/0243/Sleep-Anim.png",
+          "frameWidth": 32,
+          "frameHeight": 40,
+          "cols": 2,
+          "rows": 1,
+          "durations": [
+            30,
+            35
+          ]
+        },
+        "Hop": {
+          "file": "sprites/0243/Hop-Anim.png",
+          "frameWidth": 56,
+          "frameHeight": 96,
+          "cols": 10,
+          "rows": 8,
+          "durations": [
+            2,
+            1,
+            2,
+            3,
+            4,
+            4,
+            3,
+            2,
+            1,
+            2
+          ]
+        },
+        "Charge": {
+          "file": "sprites/0243/Charge-Anim.png",
+          "frameWidth": 56,
+          "frameHeight": 48,
+          "cols": 10,
+          "rows": 8,
+          "durations": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        "Hurt": {
+          "file": "sprites/0243/Hurt-Anim.png",
+          "frameWidth": 48,
+          "frameHeight": 64,
+          "cols": 2,
+          "rows": 8,
+          "durations": [
+            2,
+            8
+          ]
+        },
+        "Rotate": {
+          "file": "sprites/0243/Rotate-Anim.png",
+          "frameWidth": 40,
+          "frameHeight": 48,
+          "cols": 9,
+          "rows": 8,
+          "durations": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        "Attack": {
+          "file": "sprites/0243/Attack-Anim.png",
+          "frameWidth": 72,
+          "frameHeight": 80,
+          "cols": 13,
+          "rows": 8,
+          "durations": [
+            2,
+            2,
+            6,
+            1,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ]
+        }
+      }
+    },
+    "0390": {
+      "id": "0390",
+      "name": "Chimchar",
+      "line": "infernape",
+      "canFly": false,
+      "evolvesTo": "0391",
+      "evolveXp": 60,
+      "phrases": [
+        "¡Chimchaaar! 🔥",
+        "¡Jeje!",
+        "🔥",
+        "¡Vamos!"
+      ],
+      "portrait": "sprites/0390/portrait.png",
+      "roles": {
+        "idle": "Idle",
+        "walk": "Walk",
+        "fly": "Walk",
+        "dash": "Charge",
+        "sleep": "Sleep",
+        "hop": "Hop",
+        "spin": "Rotate",
+        "grab": "Hurt",
+        "eat": "Eat"
+      },
+      "animations": {
+        "Walk": {
+          "file": "sprites/0390/Walk-Anim.png",
+          "frameWidth": 32,
+          "frameHeight": 48,
+          "cols": 7,
+          "rows": 8,
+          "durations": [
+            6,
+            4,
+            4,
+            4,
+            6,
+            6,
+            4
+          ]
+        },
+        "Idle": {
+          "file": "sprites/0390/Idle-Anim.png",
+          "frameWidth": 24,
+          "frameHeight": 40,
+          "cols": 5,
+          "rows": 8,
+          "durations": [
+            30,
+            2,
+            4,
+            6,
+            2
+          ]
+        },
+        "Sleep": {
+          "file": "sprites/0390/Sleep-Anim.png",
+          "frameWidth": 24,
+          "frameHeight": 32,
+          "cols": 2,
+          "rows": 1,
+          "durations": [
+            30,
+            35
+          ]
+        },
+        "EventSleep": {
+          "file": "sprites/0390/EventSleep-Anim.png",
+          "frameWidth": 32,
+          "frameHeight": 16,
+          "cols": 2,
+          "rows": 8,
+          "durations": [
+            30,
+            35
+          ]
+        },
+        "Hop": {
+          "file": "sprites/0390/Hop-Anim.png",
+          "frameWidth": 24,
+          "frameHeight": 80,
+          "cols": 10,
+          "rows": 8,
+          "durations": [
+            2,
+            1,
+            2,
+            3,
+            4,
+            4,
+            3,
+            2,
+            1,
+            2
+          ]
+        },
+        "Charge": {
+          "file": "sprites/0390/Charge-Anim.png",
+          "frameWidth": 24,
+          "frameHeight": 40,
+          "cols": 10,
+          "rows": 8,
+          "durations": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        "Hurt": {
+          "file": "sprites/0390/Hurt-Anim.png",
+          "frameWidth": 32,
+          "frameHeight": 48,
+          "cols": 2,
+          "rows": 8,
+          "durations": [
+            2,
+            8
+          ]
+        },
+        "Rotate": {
+          "file": "sprites/0390/Rotate-Anim.png",
+          "frameWidth": 24,
+          "frameHeight": 32,
+          "cols": 9,
+          "rows": 8,
+          "durations": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        "Pose": {
+          "file": "sprites/0390/Pose-Anim.png",
+          "frameWidth": 24,
+          "frameHeight": 40,
+          "cols": 5,
+          "rows": 8,
+          "durations": [
+            8,
+            1,
+            3,
+            2,
+            8
+          ]
+        },
+        "Eat": {
+          "file": "sprites/0390/Eat-Anim.png",
+          "frameWidth": 24,
+          "frameHeight": 32,
+          "cols": 4,
+          "rows": 1,
+          "durations": [
+            6,
+            8,
+            6,
+            8
+          ]
+        },
+        "Attack": {
+          "file": "sprites/0390/Attack-Anim.png",
+          "frameWidth": 64,
+          "frameHeight": 80,
+          "cols": 10,
+          "rows": 8,
+          "durations": [
+            2,
+            4,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            2,
+            2
+          ]
+        }
+      }
+    },
+    "0391": {
+      "id": "0391",
+      "name": "Monferno",
+      "line": "infernape",
+      "canFly": false,
+      "evolvesTo": "0392",
+      "evolveXp": 100,
+      "phrases": [
+        "¡Monferno! 🔥",
+        "¡A tope!",
+        "🔥✨",
+        "¡Hyaa!"
+      ],
+      "portrait": "sprites/0391/portrait.png",
+      "roles": {
+        "idle": "Idle",
+        "walk": "Walk",
+        "fly": "Walk",
+        "dash": "Charge",
+        "sleep": "Sleep",
+        "hop": "Hop",
+        "spin": "Rotate",
+        "grab": "Hurt",
+        "eat": "Hop"
+      },
+      "animations": {
+        "Walk": {
+          "file": "sprites/0391/Walk-Anim.png",
+          "frameWidth": 48,
+          "frameHeight": 56,
+          "cols": 9,
+          "rows": 8,
+          "durations": [
+            4,
+            4,
+            2,
+            4,
+            6,
+            4,
+            2,
+            2,
+            2
+          ]
+        },
+        "Idle": {
+          "file": "sprites/0391/Idle-Anim.png",
+          "frameWidth": 32,
+          "frameHeight": 56,
+          "cols": 11,
+          "rows": 8,
+          "durations": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            2,
+            3,
+            3,
+            3,
+            2
+          ]
+        },
+        "Sleep": {
+          "file": "sprites/0391/Sleep-Anim.png",
+          "frameWidth": 24,
+          "frameHeight": 40,
+          "cols": 2,
+          "rows": 1,
+          "durations": [
+            30,
+            35
+          ]
+        },
+        "Hop": {
+          "file": "sprites/0391/Hop-Anim.png",
+          "frameWidth": 32,
+          "frameHeight": 96,
+          "cols": 10,
+          "rows": 8,
+          "durations": [
+            2,
+            1,
+            2,
+            3,
+            4,
+            4,
+            3,
+            2,
+            1,
+            2
+          ]
+        },
+        "Charge": {
+          "file": "sprites/0391/Charge-Anim.png",
+          "frameWidth": 32,
+          "frameHeight": 48,
+          "cols": 10,
+          "rows": 8,
+          "durations": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        "Hurt": {
+          "file": "sprites/0391/Hurt-Anim.png",
+          "frameWidth": 40,
+          "frameHeight": 64,
+          "cols": 2,
+          "rows": 8,
+          "durations": [
+            2,
+            8
+          ]
+        },
+        "Rotate": {
+          "file": "sprites/0391/Rotate-Anim.png",
+          "frameWidth": 32,
+          "frameHeight": 40,
+          "cols": 9,
+          "rows": 8,
+          "durations": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        "Attack": {
+          "file": "sprites/0391/Attack-Anim.png",
+          "frameWidth": 72,
+          "frameHeight": 88,
+          "cols": 11,
+          "rows": 8,
+          "durations": [
+            2,
+            4,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ]
+        }
+      }
+    },
+    "0392": {
+      "id": "0392",
+      "name": "Infernape",
+      "line": "infernape",
+      "canFly": false,
+      "evolvesTo": null,
+      "evolveXp": 0,
+      "phrases": [
+        "¡INFERNAPE! 🔥",
+        "¡Fuego!",
+        "🔥⚡",
+        "¡Listo!"
+      ],
+      "portrait": "sprites/0392/portrait.png",
+      "roles": {
+        "idle": "Idle",
+        "walk": "Walk",
+        "fly": "Walk",
+        "dash": "Charge",
+        "sleep": "Sleep",
+        "hop": "Hop",
+        "spin": "Rotate",
+        "grab": "Hurt",
+        "eat": "Hop"
+      },
+      "animations": {
+        "Walk": {
+          "file": "sprites/0392/Walk-Anim.png",
+          "frameWidth": 40,
+          "frameHeight": 56,
+          "cols": 4,
+          "rows": 8,
+          "durations": [
+            6,
+            6,
+            6,
+            6
+          ]
+        },
+        "Idle": {
+          "file": "sprites/0392/Idle-Anim.png",
+          "frameWidth": 40,
+          "frameHeight": 64,
+          "cols": 15,
+          "rows": 8,
+          "durations": [
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            2,
+            3,
+            4,
+            3,
+            2
+          ]
+        },
+        "Sleep": {
+          "file": "sprites/0392/Sleep-Anim.png",
+          "frameWidth": 32,
+          "frameHeight": 48,
+          "cols": 2,
+          "rows": 1,
+          "durations": [
+            30,
+            35
+          ]
+        },
+        "Hop": {
+          "file": "sprites/0392/Hop-Anim.png",
+          "frameWidth": 32,
+          "frameHeight": 104,
+          "cols": 10,
+          "rows": 8,
+          "durations": [
+            2,
+            1,
+            2,
+            3,
+            4,
+            4,
+            3,
+            2,
+            1,
+            2
+          ]
+        },
+        "Charge": {
+          "file": "sprites/0392/Charge-Anim.png",
+          "frameWidth": 40,
+          "frameHeight": 56,
+          "cols": 10,
+          "rows": 8,
+          "durations": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        "Hurt": {
+          "file": "sprites/0392/Hurt-Anim.png",
+          "frameWidth": 48,
+          "frameHeight": 72,
+          "cols": 2,
+          "rows": 8,
+          "durations": [
+            2,
+            8
+          ]
+        },
+        "Rotate": {
+          "file": "sprites/0392/Rotate-Anim.png",
+          "frameWidth": 32,
+          "frameHeight": 56,
+          "cols": 9,
+          "rows": 8,
+          "durations": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        "Attack": {
+          "file": "sprites/0392/Attack-Anim.png",
+          "frameWidth": 72,
+          "frameHeight": 88,
+          "cols": 13,
+          "rows": 8,
+          "durations": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            1,
+            1,
+            2,
+            2,
+            2,
+            2,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "0495": {
+      "id": "0495",
+      "name": "Snivy",
+      "line": "snivy",
+      "canFly": false,
+      "evolvesTo": "0496",
+      "evolveXp": 60,
+      "phrases": [
+        "¡Snivyyy! 🍃",
+        "Hmph~ ✨",
+        "🍃",
+        "¡Hola!"
+      ],
+      "portrait": "sprites/0495/portrait.png",
+      "roles": {
+        "idle": "Idle",
+        "walk": "Walk",
+        "fly": "Walk",
+        "dash": "Charge",
+        "sleep": "Sleep",
+        "hop": "Hop",
+        "spin": "Rotate",
+        "grab": "Hurt",
+        "eat": "Eat"
+      },
+      "animations": {
+        "Walk": {
+          "file": "sprites/0495/Walk-Anim.png",
+          "frameWidth": 32,
+          "frameHeight": 32,
+          "cols": 4,
+          "rows": 8,
+          "durations": [
+            6,
+            10,
+            6,
+            10
+          ]
+        },
+        "Idle": {
+          "file": "sprites/0495/Idle-Anim.png",
+          "frameWidth": 32,
+          "frameHeight": 40,
+          "cols": 4,
+          "rows": 8,
+          "durations": [
+            40,
+            30,
+            35,
+            30
+          ]
+        },
+        "Sleep": {
+          "file": "sprites/0495/Sleep-Anim.png",
+          "frameWidth": 32,
+          "frameHeight": 24,
+          "cols": 2,
+          "rows": 1,
+          "durations": [
+            30,
+            35
+          ]
+        },
+        "EventSleep": {
+          "file": "sprites/0495/EventSleep-Anim.png",
+          "frameWidth": 24,
+          "frameHeight": 16,
+          "cols": 2,
+          "rows": 8,
+          "durations": [
+            30,
+            35
+          ]
+        },
+        "Hop": {
+          "file": "sprites/0495/Hop-Anim.png",
+          "frameWidth": 32,
+          "frameHeight": 72,
+          "cols": 10,
+          "rows": 8,
+          "durations": [
+            2,
+            1,
+            2,
+            3,
+            4,
+            4,
+            3,
+            2,
+            1,
+            2
+          ]
+        },
+        "Charge": {
+          "file": "sprites/0495/Charge-Anim.png",
+          "frameWidth": 32,
+          "frameHeight": 32,
+          "cols": 10,
+          "rows": 8,
+          "durations": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        "Hurt": {
+          "file": "sprites/0495/Hurt-Anim.png",
+          "frameWidth": 48,
+          "frameHeight": 64,
+          "cols": 2,
+          "rows": 8,
+          "durations": [
+            2,
+            8
+          ]
+        },
+        "Rotate": {
+          "file": "sprites/0495/Rotate-Anim.png",
+          "frameWidth": 32,
+          "frameHeight": 32,
+          "cols": 9,
+          "rows": 8,
+          "durations": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        "Pose": {
+          "file": "sprites/0495/Pose-Anim.png",
+          "frameWidth": 24,
+          "frameHeight": 32,
+          "cols": 3,
+          "rows": 8,
+          "durations": [
+            12,
+            2,
+            8
+          ]
+        },
+        "Appeal": {
+          "file": "sprites/0495/Appeal-Anim.png",
+          "frameWidth": 40,
+          "frameHeight": 40,
+          "cols": 12,
+          "rows": 8,
+          "durations": [
+            2,
+            3,
+            4,
+            1,
+            1,
+            4,
+            3,
+            3,
+            3,
+            3,
+            3,
+            2
+          ]
+        },
+        "Eat": {
+          "file": "sprites/0495/Eat-Anim.png",
+          "frameWidth": 24,
+          "frameHeight": 32,
+          "cols": 4,
+          "rows": 1,
+          "durations": [
+            6,
+            8,
+            6,
+            8
+          ]
+        },
+        "Attack": {
+          "file": "sprites/0495/Attack-Anim.png",
+          "frameWidth": 64,
+          "frameHeight": 72,
+          "cols": 10,
+          "rows": 8,
+          "durations": [
+            2,
+            4,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            2,
+            2
+          ]
+        }
+      }
+    },
+    "0496": {
+      "id": "0496",
+      "name": "Servine",
+      "line": "snivy",
+      "canFly": false,
+      "evolvesTo": "0497",
+      "evolveXp": 100,
+      "phrases": [
+        "¡Servine! 🍃",
+        "✨",
+        "¡Elegante!",
+        "🍃♪"
+      ],
+      "portrait": "sprites/0496/portrait.png",
+      "roles": {
+        "idle": "Idle",
+        "walk": "Walk",
+        "fly": "Walk",
+        "dash": "Charge",
+        "sleep": "Sleep",
+        "hop": "Hop",
+        "spin": "Rotate",
+        "grab": "Hurt",
+        "eat": "Hop"
+      },
+      "animations": {
+        "Walk": {
+          "file": "sprites/0496/Walk-Anim.png",
+          "frameWidth": 32,
+          "frameHeight": 40,
+          "cols": 4,
+          "rows": 8,
+          "durations": [
+            8,
+            12,
+            8,
+            12
+          ]
+        },
+        "Idle": {
+          "file": "sprites/0496/Idle-Anim.png",
+          "frameWidth": 32,
+          "frameHeight": 48,
+          "cols": 5,
+          "rows": 8,
+          "durations": [
+            40,
+            2,
+            6,
+            3,
+            2
+          ]
+        },
+        "Sleep": {
+          "file": "sprites/0496/Sleep-Anim.png",
+          "frameWidth": 32,
+          "frameHeight": 32,
+          "cols": 2,
+          "rows": 1,
+          "durations": [
+            30,
+            35
+          ]
+        },
+        "Hop": {
+          "file": "sprites/0496/Hop-Anim.png",
+          "frameWidth": 32,
+          "frameHeight": 88,
+          "cols": 10,
+          "rows": 8,
+          "durations": [
+            2,
+            1,
+            2,
+            3,
+            4,
+            4,
+            3,
+            2,
+            1,
+            2
+          ]
+        },
+        "Charge": {
+          "file": "sprites/0496/Charge-Anim.png",
+          "frameWidth": 24,
+          "frameHeight": 40,
+          "cols": 10,
+          "rows": 8,
+          "durations": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        "Hurt": {
+          "file": "sprites/0496/Hurt-Anim.png",
+          "frameWidth": 48,
+          "frameHeight": 56,
+          "cols": 2,
+          "rows": 8,
+          "durations": [
+            2,
+            8
+          ]
+        },
+        "Rotate": {
+          "file": "sprites/0496/Rotate-Anim.png",
+          "frameWidth": 32,
+          "frameHeight": 40,
+          "cols": 9,
+          "rows": 8,
+          "durations": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        "Attack": {
+          "file": "sprites/0496/Attack-Anim.png",
+          "frameWidth": 64,
+          "frameHeight": 80,
+          "cols": 10,
+          "rows": 8,
+          "durations": [
+            2,
+            4,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            2,
+            2
+          ]
+        }
+      }
+    },
+    "0497": {
+      "id": "0497",
+      "name": "Serperior",
+      "line": "snivy",
+      "canFly": false,
+      "evolvesTo": null,
+      "evolveXp": 0,
+      "phrases": [
+        "¡Serperior! 🌿",
+        "👑✨",
+        "Impecable~",
+        "🌿"
+      ],
+      "portrait": "sprites/0497/portrait.png",
+      "roles": {
+        "idle": "Idle",
+        "walk": "Walk",
+        "fly": "Walk",
+        "dash": "Charge",
+        "sleep": "Sleep",
+        "hop": "Hop",
+        "spin": "Rotate",
+        "grab": "Hurt",
+        "eat": "Hop"
+      },
+      "animations": {
+        "Walk": {
+          "file": "sprites/0497/Walk-Anim.png",
+          "frameWidth": 40,
+          "frameHeight": 56,
+          "cols": 7,
+          "rows": 8,
+          "durations": [
+            8,
+            6,
+            6,
+            8,
+            6,
+            6,
+            6
+          ]
+        },
+        "Idle": {
+          "file": "sprites/0497/Idle-Anim.png",
+          "frameWidth": 32,
+          "frameHeight": 48,
+          "cols": 2,
+          "rows": 8,
+          "durations": [
+            40,
+            30
+          ]
+        },
+        "Sleep": {
+          "file": "sprites/0497/Sleep-Anim.png",
+          "frameWidth": 24,
+          "frameHeight": 40,
+          "cols": 2,
+          "rows": 1,
+          "durations": [
+            30,
+            35
+          ]
+        },
+        "Hop": {
+          "file": "sprites/0497/Hop-Anim.png",
+          "frameWidth": 40,
+          "frameHeight": 96,
+          "cols": 10,
+          "rows": 8,
+          "durations": [
+            2,
+            1,
+            2,
+            3,
+            4,
+            4,
+            3,
+            2,
+            1,
+            2
+          ]
+        },
+        "Charge": {
+          "file": "sprites/0497/Charge-Anim.png",
+          "frameWidth": 48,
+          "frameHeight": 40,
+          "cols": 10,
+          "rows": 8,
+          "durations": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        "Hurt": {
+          "file": "sprites/0497/Hurt-Anim.png",
+          "frameWidth": 48,
+          "frameHeight": 64,
+          "cols": 2,
+          "rows": 8,
+          "durations": [
+            2,
+            8
+          ]
+        },
+        "Rotate": {
+          "file": "sprites/0497/Rotate-Anim.png",
+          "frameWidth": 32,
+          "frameHeight": 48,
+          "cols": 9,
+          "rows": 8,
+          "durations": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        "Attack": {
+          "file": "sprites/0497/Attack-Anim.png",
+          "frameWidth": 80,
+          "frameHeight": 80,
+          "cols": 10,
+          "rows": 8,
+          "durations": [
+            2,
+            6,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            2,
+            2
+          ]
+        }
+      }
+    }
+  }
+}

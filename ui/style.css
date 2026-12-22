@@ -1,0 +1,101 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  width: 260px;
+  height: 260px;
+  overflow: hidden;
+  background: transparent;
+  user-select: none;
+  -webkit-user-select: none;
+  font-family: "Consolas", "Courier New", monospace;
+}
+
+#stage {
+  position: relative;
+  width: 260px;
+  height: 260px;
+  background: transparent;
+}
+
+#canvas {
+  display: block;
+  width: 260px;
+  height: 260px;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+  cursor: grab;
+}
+
+#canvas.grabbing {
+  cursor: grabbing;
+}
+
+/* Pixel-art retro speech bubble */
+#bubble {
+  position: absolute;
+  left: 50%;
+  top: 10px;
+  max-width: 244px;
+  transform: translate(-50%, 6px);
+  padding: 5px 10px;
+  background: #fffdf2;
+  color: #26222e;
+  border: 2px solid #26222e;
+  box-shadow:
+    0 3px 0 rgba(38, 34, 46, 0.25),
+    inset 0 -2px 0 #ebe4cc;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+  text-align: center;
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.14s ease, transform 0.14s ease;
+}
+
+#bubble.show {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+
+#bubble::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -6px;
+  width: 8px;
+  height: 8px;
+  transform: translateX(-50%) rotate(45deg);
+  background: #ebe4cc;
+  border-right: 2px solid #26222e;
+  border-bottom: 2px solid #26222e;
+}
+
+/* Optional subtle retro EXP toast (only shown briefly in evolution mode) */
+#xp-toast {
+  position: absolute;
+  left: 50%;
+  top: 44px;
+  transform: translate(-50%, 4px);
+  padding: 2px 7px;
+  background: rgba(38, 34, 46, 0.88);
+  color: #ffe566;
+  border: 1.5px solid #ffe566;
+  font-size: 10px;
+  font-weight: 700;
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.16s ease, transform 0.16s ease;
+}
+
+#xp-toast.show {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
