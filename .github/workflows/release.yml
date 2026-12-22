@@ -17,7 +17,7 @@ jobs:
           - platform: windows-latest
             args: ''
             label: windows-x64
-          - platform: macos-14
+          - platform: macos-15
             args: '--target universal-apple-darwin'
             label: macos-universal
 
