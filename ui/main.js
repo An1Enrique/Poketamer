@@ -1210,6 +1210,9 @@ async function setupListeners() {
         state.desktopOnly = Boolean(value);
         say(state.desktopOnly ? 'Solo en escritorio 🖥️' : 'Siempre encima ✨', 1600);
         break;
+      case 'autostart':
+        say(value ? '¡Arrancaré al encender! 💻' : 'Inicio automático desactivado', 1600);
+        break;
       case 'evolution_mode':
         state.evolutionMode = Boolean(value);
         if (state.evolutionMode) {

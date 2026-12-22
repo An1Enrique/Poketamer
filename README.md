@@ -20,7 +20,7 @@ Puedes cambiar de Pokémon cuando quieras desde el menú, sin perder tu favorito
   - **Elegir Pokémon**: cambia entre todos los Pokémon disponibles.
   - **Solo en el escritorio**: actívalo si prefieres que se quede detrás de tus ventanas y no moleste mientras usas otras apps.
   - **Modo evolución (cuidados)**: actívalo si quieres cuidar a tu Pokémon con caricias y bayas para verlo evolucionar.
-  - **Seguir al cursor**, **Sonido retro**, **Tamaño** (`Pequeño`, `Mediano`, `Grande`), **Ocultar** y **Salir**.
+  - **Seguir al cursor**, **Sonido retro**, **Iniciar al encender el PC** *(activado automáticamente)*, **Tamaño** (`Pequeño`, `Mediano`, `Grande`), **Ocultar** y **Salir**.
 
 ---
 

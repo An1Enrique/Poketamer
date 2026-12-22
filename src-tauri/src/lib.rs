@@ -12,6 +12,7 @@ use tauri::{
     tray::{MouseButton, MouseButtonState, TrayIconBuilder, TrayIconEvent},
     AppHandle, Emitter, Manager, PhysicalPosition, Position, Runtime, State, WebviewWindow,
 };
+use tauri_plugin_autostart::{MacosLauncher, ManagerExt};
 
 #[derive(Debug, Clone, Copy)]
 struct SpeciesMeta {
@@ -68,6 +69,7 @@ struct UserPrefs {
     pixel_scale: u32,
     follow_cursor: bool,
     sound_enabled: bool,
+    autostart_initialized: bool,
 }
 
 impl Default for UserPrefs {
@@ -80,6 +82,7 @@ impl Default for UserPrefs {
             pixel_scale: 3,
             follow_cursor: false,
             sound_enabled: true,
+            autostart_initialized: false,
         }
     }
 }
@@ -337,6 +340,11 @@ fn build_pet_menu<R: Runtime>(
     let desktop_item = CheckMenuItemBuilder::with_id("toggle_desktop_only", "Solo en el escritorio")
         .checked(prefs.desktop_only)
         .build(app)?;
+    let autostart_enabled = app.autolaunch().is_enabled().unwrap_or(false);
+    let autostart_item =
+        CheckMenuItemBuilder::with_id("toggle_autostart", "Iniciar al encender el PC")
+            .checked(autostart_enabled)
+            .build(app)?;
     let evo_toggle = CheckMenuItemBuilder::with_id("toggle_evolution", "Modo evolución (cuidados)")
         .checked(prefs.evolution_mode)
         .build(app)?;
@@ -372,7 +380,14 @@ fn build_pet_menu<R: Runtime>(
         .separator()
         .item(&poke_menu)
         .separator()
-        .items(&[&desktop_item, &evo_toggle, &follow_item, &sound_item, &size_submenu])
+        .items(&[
+            &desktop_item,
+            &autostart_item,
+            &evo_toggle,
+            &follow_item,
+            &sound_item,
+            &size_submenu,
+        ])
         .separator()
         .items(&[&vis_item, &quit_item])
         .build()
@@ -486,6 +501,21 @@ fn handle_menu_action<R: Runtime>(app: &AppHandle<R>, id: &str) {
                 apply_window_layer(w, next);
             }
             emit_cmd("desktop_only", Some(serde_json::json!(next)));
+        }
+        "toggle_autostart" => {
+            let mgr = app.autolaunch();
+            let currently = mgr.is_enabled().unwrap_or(false);
+            let next = !currently;
+            if next {
+                let _ = mgr.enable();
+            } else {
+                let _ = mgr.disable();
+            }
+            if let Ok(mut p) = state.prefs.lock() {
+                p.autostart_initialized = true;
+            }
+            save_prefs(&state);
+            emit_cmd("autostart", Some(serde_json::json!(next)));
         }
         "toggle_evolution" => {
             let next = if let Ok(mut p) = state.prefs.lock() {
@@ -757,6 +787,10 @@ pub fn run() {
     let shared = Arc::new(SharedState::default());
 
     tauri::Builder::default()
+        .plugin(tauri_plugin_autostart::init(
+            MacosLauncher::LaunchAgent,
+            None,
+        ))
         .manage(shared.clone())
         .invoke_handler(tauri::generate_handler![
             pet_ready,
@@ -782,6 +816,23 @@ pub fn run() {
                 }
                 if let Ok(mut sp) = shared.state_path.lock() {
                     *sp = Some(path);
+                }
+            }
+
+            // Enable launch-at-login automatically on first release run
+            #[cfg(not(debug_assertions))]
+            {
+                let should_init = shared
+                    .prefs
+                    .lock()
+                    .map(|p| !p.autostart_initialized)
+                    .unwrap_or(false);
+                if should_init {
+                    let _ = app.autolaunch().enable();
+                    if let Ok(mut p) = shared.prefs.lock() {
+                        p.autostart_initialized = true;
+                    }
+                    save_prefs(&shared);
                 }
             }
 
